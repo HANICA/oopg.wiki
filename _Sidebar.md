@@ -1,5 +1,6 @@
 - [[01 Eigen game starten | 01-Eigen game-starten]]
 - [[02 Sprites gebruiken]]
+- [[02a Sprites bewegen]]
 - [[03 Achtergrond invoegen]]
 - [[04 Update loop]]
 - [[05 Tile collisions]]
