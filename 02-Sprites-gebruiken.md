@@ -1,10 +1,12 @@
 In deze korte tutorial gaan we:
 
-1. Een plaatje inladen met behulp van SpriteObject
-2. Dit object laten bewegen
+1. De GameEngine extenden waardoor we onze eigen game kunnen draaien
+2. Een plaatje inladen met behulp van SpriteObject
 
 ## GameEngine
-In OOPG is het meest centrale gedeelte de class GameEngine. Deze class zorgt dat
+In OOPG is het meest centrale gedeelte de class
+[`GameEngine`](http://hanica.github.io/oopg/nl/han/ica/oopdprocessingenginehan/engine/GameEngine.html).
+Deze class zorgt dat
 de game gaat draaien en dat de dingen getekend worden. In termen van Processing:
 de plek waar de `setup` en de `draw` methode worden gebruikt.
 
@@ -78,6 +80,7 @@ public class TutorialWorld extends GameEngine {
 De `SpriteObject` class kan gebruikt worden om plaatjes te laten tekenen en die 
 in de `GameEngine` een plekje te geven op het canvas. In onze Player class zie
 je dan ook in de constructor dat er een plaatje aan de super wordt meegegeven.
+Het plaatje kan je [hier](./assets/player.png) vinden. Het plaatje komt van [Kenney](http://kenney.nl/assets/platformer-characters-1)
 
 Verder doet deze class nog niets. Ook hier is de `update()` methode verplicht,
 en is dit een hele goede plek om beweging van een karakter bij te houden.
@@ -92,6 +95,8 @@ public class Player extends SpriteObject {
     private TutorialWorld world;
 
     public Player(TutorialWorld world) {
+        // Met `.concat()` plak je 2 strings aan elkaar.
+        // De methode returned een nieuwe String terug. 
         super(new Sprite(TutorialWorld.MEDIA_URL.concat("player.png")));
     }
 
@@ -104,3 +109,5 @@ public class Player extends SpriteObject {
 }
 ```
 
+Het eindresultaat ziet er dan als volgt uit:
+![TutorialWorld met Player](./assets/02_eindresultaat.png)
