@@ -39,9 +39,8 @@ geimplementeerd moet zijn. Dus vandaar dat deze er nu even leeg in staat.
 ```java
 package party.game.tutorial;
 
-import nl.han.ica.OOPDProcessingEngineHAN.Engine.GameEngine;
-import nl.han.ica.OOPDProcessingEngineHAN.View.View;
-import processing.core.PApplet;
+import nl.han.ica.oopg.engine.GameEngine;
+import nl.han.ica.oopg.view.View;
 
 public class TutorialWorld extends GameEngine {
     private Player player;
@@ -88,8 +87,8 @@ en is dit een hele goede plek om beweging van een karakter bij te houden.
 ```java
 package party.game.tutorial;
 
-import nl.han.ica.OOPDProcessingEngineHAN.Objects.Sprite;
-import nl.han.ica.OOPDProcessingEngineHAN.Objects.SpriteObject;
+import nl.han.ica.oopg.objects.Sprite;
+import nl.han.ica.oopg.objects.SpriteObject;
 
 public class Player extends SpriteObject {
     private TutorialWorld world;
