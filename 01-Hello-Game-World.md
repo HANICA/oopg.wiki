@@ -76,4 +76,4 @@ public class HelloWorld extends GameEngine {
 }
 ```
 
-Gelukt? Ga dan door naar het [volgende deel](02-Sprites-gebruiken.md) van deze tutorial.
+Gelukt? Ga dan door naar het [volgende deel](02-Sprites-gebruiken) van deze tutorial.
