@@ -1,4 +1,4 @@
-- [[01 Eigen game starten | 01-Eigen game-starten]]
+- [[01 Hello Game World | 01-Hello-Game-World]]
 - [[02 Sprites gebruiken]]
 - [[02a Sprites bewegen]]
 - [[03 Achtergrond invoegen]]

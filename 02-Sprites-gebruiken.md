@@ -5,7 +5,7 @@ In deze korte tutorial gaan we:
 
 ## GameEngine
 In OOPG is het meest centrale gedeelte de class
-[`GameEngine`](http://hanica.github.io/oopg/nl/han/ica/oopdprocessingenginehan/engine/GameEngine.html).
+[`GameEngine`](http://hanica.github.io/oopg/nl/han/ica/oopg/engine/GameEngine.html).
 Deze class zorgt dat
 de game gaat draaien en dat de dingen getekend worden. In termen van Processing:
 de plek waar de `setup` en de `draw` methode worden gebruikt.
