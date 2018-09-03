@@ -46,3 +46,4 @@ Nou moeten we deze (of de Player) nog Collidable maken. Voor nu voegen we de col
 Als het goed is verdwijnt de `Disc` nu alleen als de speler er tegen aanspringt. Het kan zijn dat het niet *pixel perfect* aanvoelt. Dat kan kloppen. Daar moet je dan nog even wat aanpassingen voor maken.
 
 ![kort filmpje](https://thumbs.gfycat.com/RawVelvetyIsabellinewheatear-size_restricted.gif)
+
