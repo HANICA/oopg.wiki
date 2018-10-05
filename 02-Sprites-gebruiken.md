@@ -47,6 +47,7 @@ public class TutorialWorld extends GameEngine {
     
     // Deze regel maakt het makkelijker om te refereren naar je plaatjes.
     public static String MEDIA_URL = "src/main/java/party/game/tutorial/media/";
+    
     public static void main(String[] args) {
         TutorialWorld tw = new TutorialWorld();
         tw.runSketch();
