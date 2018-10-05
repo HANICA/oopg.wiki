@@ -57,6 +57,10 @@ public class TutorialWorld extends GameEngine {
         int worldWidth = 500;
         int worldHeight = 500;
         
+        // uiteraard kan je het toevoegen van
+        // nieuwe game objects misschien het beste
+        // in een aparte methode doen
+        // i.p.v. de update zo groot te maken.
         player = new Player(this);
         addGameObject(player, 200, 200);
         
