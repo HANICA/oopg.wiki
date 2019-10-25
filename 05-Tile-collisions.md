@@ -48,7 +48,7 @@ public class FloorTile extends Tile {
         // Load Sprites
         Sprite floorSprite = new Sprite(this.MEDIA_URL.concat("platformPack_tile001.png"));
         // Create tile types with the right Tile class and sprite
-        TileType<BoardsTile> floorTileType = new TileType<>(FloorTile.class, floorSprite);
+        TileType<FloorTile> floorTileType = new TileType<>(FloorTile.class, floorSprite);
 
         TileType[] tileTypes = {floorTileType};
         int tileSize = 64;

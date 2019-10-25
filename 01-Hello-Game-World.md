@@ -10,8 +10,8 @@ Om te starten gaan we ervan uit dat het gelukt is om de [up-and-running](https:/
 De volgende stappen moet je nemen:
 
 0. Volg [up-and-running](https://github.com/HANICA/oopg/blob/master/up-and-running.md) om de repo te kopieren en de folder in Eclipse te importeren.
-1. Maak een nieuwe `package` aan voor je eigen spel.
-2. Schrijf een stuk code met een `public static void main` methode die *Hello World!* op het scherm zet.
+1. Maak een nieuwe `package` aan voor je eigen spel (NB: Java package names zijn [geheel in kleine letters](https://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html).
+2. Schrijf een stuk code met een `public static void main` methode die *Hello, World!* op het scherm zet.
 3. Schrijf de rest van je game. :tada: (zie de volgende [tutorial](02-Sprites-gebruiken.md))
 
 ## Stap 1: Maak een nieuwe `package` aan
@@ -48,7 +48,7 @@ public class HelloWorld extends GameEngine {
 	public static void main(String[] args) {
 		HelloWorld hw = new HelloWorld();
 
-				// deze methode start de game.
+		// deze methode start de game.
 		hw.runSketch();
 	}
 
@@ -57,7 +57,7 @@ public class HelloWorld extends GameEngine {
 		int worldWidth = 500;
 		int worldHeight = 500;
 		
-		TextObject to = new TextObject("Hello World!", 40);
+		TextObject to = new TextObject("Hello, World!", 40);
 		to.setForeColor(255, 255, 255, 255);
 		addGameObject(to, 100, 100);
 		
