@@ -68,7 +68,7 @@ public class FloorTile extends Tile {
 
 Als het goed is krijg je nu iets wat er zo uit ziet (wellicht met de speler op de verkeerde plek.)
 
-![Achtergrond met tiles](assets/05_background_tiles.png)
+![Achtergrond met tiles](assets/05_tile_background.png)
 
 Op het moment gebeurt er nog niets interessants. We willen eigenlijk dat de speler niet door het platform heen kan gaan. Dus daarvoor moeten we nog toevoegen dat de speler altijd naar beneden valt (net zoals met zwaartekracht). En dat de speler dus niet door de ondergond heen kan zweven.
 
