@@ -1,29 +1,28 @@
 In deze korte tutorial gaan we:
 
-1. De GameEngine extenden waardoor we onze eigen game kunnen draaien
+1. De GameEngine extenden om onze eigen game te kunnen draaien
 2. Een plaatje inladen met behulp van SpriteObject
 
 ## GameEngine
-In OOPG is het meest centrale gedeelte de class
-[`GameEngine`](http://hanica.github.io/oopg/nl/han/ica/oopg/engine/GameEngine.html).
-Deze class zorgt dat
-de game gaat draaien en dat de dingen getekend worden. In termen van Processing:
-de plek waar de `setup` en de `draw` methode worden gebruikt.
+In OOPG is het meest centrale gedeelte de class [`GameEngine`](http://hanica.github.io/oopg/nl/han/ica/oopg/engine/GameEngine.html).
+Deze class zorgt dat de game gaat draaien en dat de dingen getekend worden. In termen van Processing: de plek waar de `setup` en de `draw` methode worden gebruikt.
 
 Om te starten maken we in onze eigen package een nieuwe class aan:
-`TutorialWorld` die overerft van de GameObject class.
+`TutorialWorld` die overerft van de `GameObject` class.
 
 #### TutorialWorld.java
-In de onderstaande class zijn er een aantal dingen waar je even op moet letten,
-elke game moeten deze geimplementeerd hebben:
+In de onderstaande class moet je even op een aantal dingen letten. 
+Ten eerste moet je in elke game de volgende twee methodes implementeren:
 * [`setupGame()`](#setupgame)
 * [`update()`](#update)
+
+Vergeet de `@Override` annotatie niet boven de methode te zetten. Via deze annotatie kan/zal de Java compiler het je aangeven als je een spelfout maakt in de methodenaam (of types van eventuele parameters). Dergelijke fouten geven anders geen compile error, maar leiden er wel toe dat je de gewenste methode helemaal niet zou overriden.
 
 #### `setupGame()`
 In deze methode zet je een aantal dingen klaar. Wat echt noodzakelijk is, is om
 op dit punt de methode `setView(view)` aan te roepen. Dat mag natuurlijk ook
 binnen een andere methode. Maar zonder deze `View` weet de GameEngine niet waar
-er naar gekeken moet worden, en zal de applicatie crashen.
+er naar gekeken moet worden en zal de applicatie crashen.
 
 Deze methode is ook de uitgelezen plek om je karakter (of `Player` in dit
 voorbeeld), je vijanden of allerlei andere `GameObject`s in te laden en toe
@@ -34,7 +33,7 @@ Maar is voor dit korte voorbeeld even allemaal onder elkaar geplaatst.
 In de update methode kan je alles doen wat door de tijd veranderlijk is. Dus
 bijvoorbeeld het toevoegen van nieuwe items of iets dergelijks. Voor nu is deze
 methode leeg. De `GameEngine` abstract class schrijft echter wel voor dat deze
-geimplementeerd moet zijn. Dus vandaar dat deze er nu even leeg in staat.
+geïmplementeerd moet zijn. Dus vandaar dat deze er nu even leeg in staat.
 
 ```java
 package party.game.tutorial;
@@ -73,7 +72,7 @@ public class TutorialWorld extends GameEngine {
 
     @Override
     public void update() {
-        // Dit doet nog helemaal niks
+        // Dit doet nog helemaal niks.
         
     }
 
@@ -102,6 +101,7 @@ public class Player extends SpriteObject {
         // Met `.concat()` plak je 2 strings aan elkaar.
         // De methode returned een nieuwe String terug. 
         super(new Sprite(TutorialWorld.MEDIA_URL.concat("player.png")));
+        this.world = world;
     }
 
     @Override
