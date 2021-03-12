@@ -3,7 +3,7 @@ In deze korte tutorial gaan we op basis van de vorige tutorial (deze tutorial is
   * aan de slag met het voortbewegen van GameObjects
 
 ## Input van het toetsenbord
-Elke klasse die overerft van het type GameObject kan de member method `keyPressed` overriden. Dat betekent dus dat voor onze `Player` klasse die weg hebben gemaakt in de voorgaande tutorial we een methode toe kunnen voegen met de `@Override` annotatie. 
+Elke klasse die overerft van het type GameObject kan de member method `keyPressed` overriden. Dat betekent dus dat voor onze `Player` klasse die we hebben gemaakt in de voorgaande tutorial we een methode toe kunnen voegen met de `@Override` annotatie. 
 
 ```java
     @Override
