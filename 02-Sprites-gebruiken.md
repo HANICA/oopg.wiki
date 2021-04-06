@@ -8,7 +8,7 @@ In OOPG is het meest centrale gedeelte de class [`GameEngine`](http://hanica.git
 Deze class zorgt dat de game gaat draaien en dat de dingen getekend worden. In termen van Processing: de plek waar de `setup` en de `draw` methode worden gebruikt.
 
 Om te starten maken we in onze eigen package een nieuwe class aan:
-`TutorialWorld` die overerft van de `GameObject` class.
+`TutorialWorld` die overerft van de `GameEngine` class.
 
 #### TutorialWorld.java
 In de onderstaande class moet je even op een aantal dingen letten. 
@@ -114,4 +114,5 @@ public class Player extends SpriteObject {
 ```
 
 Het eindresultaat ziet er dan als volgt uit:
+
 ![TutorialWorld met Player](./assets/02_eindresultaat.png)
